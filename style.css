@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #031b2e;
+    color: rgb(241, 236, 236);
+}
+header {
+    text-align: center;
+    background-color: #062a4d;
+    padding: 20px;
+}
+header h1 {
+    color: #00c3ff;
+}
+nav {
+    background-color: #0a3a63;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #167db4;
+}
+.card {
+    background-color: #082a45;
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+.card h2 {
+    color: #00c3ff;
+}
+.card img {
+    width: 50%;
+    height: 30%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+.card p {
+    font-size: 18px;
+    line-height: 1.2;
+}
